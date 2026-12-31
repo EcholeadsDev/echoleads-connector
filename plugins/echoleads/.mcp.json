@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "echoleads": {
+      "type": "http",
+      "url": "https://dashboardapi.echoleads.ai/mcp"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "name": "echoleads",
+  "displayName": "echoleads.ai",
+  "version": "1.1.0",
+  "icon": "./.claude-plugin/icon.png",
+  "license": "ISC",
+  "description": "Connect Claude to echoleads.ai — AI voice calling agents, WhatsApp AI bots, outbound/inbound campaigns, automated call & follow-up workflows, and Sales CRM analytics. Strictly read-only (GET) access with admin, workspace, and subadmin permissions.",
+  "author": {
+    "name": "RUDRAVEGA AI LABS PVT LTD",
+    "email": "support@echoleads.ai",
+    "url": "https://echoleads.ai"
+  },
+  "homepage": "https://echoleads.ai",
+  "privacyPolicyUrl": "https://echoleads.ai/privacy-policy",
+  "keywords": [
+    "echoleads.ai",
+    "echoleads",
+    "rudravega",
+    "mcp",
+    "connector",
+    "oauth",
+    "ai-agents",
+    "whatsapp",
+    "campaigns",
+    "workflows",
+    "crm",
+    "analytics"
+  ]
+}

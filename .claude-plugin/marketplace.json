@@ -1,0 +1,29 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "echoleads-marketplace",
+  "description": "Official plugin marketplace for echoleads.ai MCP connector and workflow skills by RUDRAVEGA AI LABS PVT LTD.",
+  "owner": {
+    "name": "RUDRAVEGA AI LABS PVT LTD",
+    "email": "support@echoleads.ai"
+  },
+  "plugins": [
+    {
+      "name": "echoleads",
+      "source": "./plugins/echoleads",
+      "description": "Connect Claude to echoleads.ai — AI voice calling agents, WhatsApp AI bots, outbound/inbound campaigns, automated call & follow-up workflows, and Sales CRM analytics. Read-only (GET) access with admin, workspace, and subadmin permissions.",
+      "version": "1.1.0",
+      "category": "productivity",
+      "tags": [
+        "echoleads.ai",
+        "echoleads",
+        "ai-agents",
+        "whatsapp",
+        "campaigns",
+        "workflows",
+        "crm",
+        "analytics",
+        "mcp"
+      ]
+    }
+  ]
+}

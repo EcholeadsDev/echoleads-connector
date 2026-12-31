@@ -1,0 +1,15 @@
+{
+  "name": "echoleads-mcp-plugin",
+  "version": "1.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Zero-dependency MCP stdio server plugin for EchoLeads (read-only GET APIs with admin-based permissions).",
+  "main": "./server/index.mjs",
+  "scripts": {
+    "start": "node ./server/index.mjs",
+    "test": "node --test ./tests/smoke.test.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
